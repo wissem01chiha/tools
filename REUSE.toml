@@ -1,0 +1,56 @@
+version = 1
+
+[[annotations]]
+path = [".devcontainer/**", ".gitignore", ".nvmrc", ".pre-commit-config.yaml", ".versionrc", "CHANGELOG.md", "CONTRIBUTING.md", "README.md", "SECURITY.md", "VERSION.txt", "requirements.txt", "REUSE.toml", "LICENSE", "LICENSE-HEADER.txt", "install.bat", "install.ps1", "install.sh"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2025-2026 Wissem Chiha"
+SPDX-License-Identifier = "LGPL-2.1-only"
+
+[[annotations]]
+path = ["build/**", "ci/**", "debug/**", "quality/**", "shared/**", "test/**", "toolchain/**", "utils/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2025-2026 Wissem Chiha"
+SPDX-License-Identifier = "LGPL-2.1-only"
+
+[[annotations]]
+path = ["3rdparty/bash-logger/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2026 Graham Watts"
+SPDX-License-Identifier = "LicenseRef-MIT-Graham-Watts"
+
+[[annotations]]
+path = ["3rdparty/checkbashisms/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 1998-2003 Richard Braakman, Josip Rodin and Julian Gilbey"
+SPDX-License-Identifier = "GPL-2.0-only"
+
+[[annotations]]
+path = ["3rdparty/cinclude2dot/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2007 Free Software Foundation, Inc."
+SPDX-License-Identifier = "GPL-3.0-only"
+
+[[annotations]]
+path = ["3rdparty/cinclude2dot/cinclude2png.bat", "test/ctest/win/RunCommonTesting.bat", "quality/clang-format/unix/clang-format.sh", "shared/python/generate_umbrella_header.py"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2025-2026 Wissem Chiha"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["quality/clang-format/unix/run-clang-format.sh", "quality/clang-format/win/run-clang-format.bat"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2026 Maxtek Consulting"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["3rdparty/git-open/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2013-2017 Jason McCreary, Paul Irish and contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["patches/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2018-2025 Chris Jones, Michael Dickens, and contributors"
+SPDX-License-Identifier = "MIT"
+
