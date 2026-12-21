@@ -30,15 +30,15 @@
 #include_next <mach/port.h>
 
 #ifdef xnu_static_assert_struct_size
-  #ifndef __has_extension
-    #undef xnu_static_assert_struct_size
-    #define xnu_static_assert_struct_size(a, b)
-  #else
-    #if !__has_extension(c_static_assert)
-      #undef xnu_static_assert_struct_size
-      #define xnu_static_assert_struct_size(a, b)
-    #endif
-  #endif
+#ifndef __has_extension
+#undef xnu_static_assert_struct_size
+#define xnu_static_assert_struct_size(a, b)
+#else
+#if !__has_extension(c_static_assert)
+#undef xnu_static_assert_struct_size
+#define xnu_static_assert_struct_size(a, b)
+#endif
+#endif
 #endif
 
 #endif /* _MACPORTS_MACH_PORT_H_ */
